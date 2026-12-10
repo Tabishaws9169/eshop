@@ -17,7 +17,7 @@ resource "aws_launch_template" "webapp" {
   block_device_mappings {
     device_name = "/dev/xvda"
     ebs {
-      volume_size           = 31
+      volume_size           = var.disk-size
       volume_type           = "gp3"
       delete_on_termination = true
     }
