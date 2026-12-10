@@ -3,6 +3,6 @@ output "alb_dns_name" {
   value       = aws_lb.webapp-alb.dns_name
 }
 
-output "show_azs" {
+output "show_avilibility_zones" {
   value = data.aws_availability_zones.available
 }
